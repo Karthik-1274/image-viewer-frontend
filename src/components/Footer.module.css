@@ -1,0 +1,74 @@
+/* Footer.module.css */
+
+.footer {
+  background: #f8f1e4; /* soft cream */
+  padding: 40px 20px;
+  color: #4a3b2d;
+  text-align: center;
+  font-family: "Poppins", serif;
+  margin-top: 40px;
+  border-top: 3px solid #d4b68a;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.footerTop {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+  padding-bottom: 25px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+}
+
+.footerCol {
+  width: 30%;
+  min-width: 260px;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+/* Headings */
+.footerCol h3 {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #4a3b2d;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+}
+
+/* Text & links */
+.footerCol p,
+.footerCol a {
+  font-size: 17px;
+  color: #4a3b2d;
+  text-decoration: none;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.footerCol a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+.footerBottom {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #4a3b2d;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footerTop {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footerCol {
+    width: 100%;
+    max-width: 400px;
+  }
+}

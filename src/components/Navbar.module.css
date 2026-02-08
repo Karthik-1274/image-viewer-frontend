@@ -1,0 +1,57 @@
+/* Navbar.module.css */
+
+/* NAVBAR */
+.navbar {
+  background: linear-gradient(to right, #b58b35, #e6c786, #b58b35);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+/* LINKS */
+.navLinks {
+  display: flex;
+  gap: 25px;
+}
+
+.navLinks a {
+  text-decoration: none;
+  font-size: 18px;
+  color: white;
+  font-weight: 600;
+  opacity: 0.9;
+  transition: 0.3s;
+}
+
+.navLinks a:hover {
+  opacity: 1;
+  transform: scale(1.05);
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+/* LOGO */
+.navLogo img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: 3px solid white;
+  object-fit: cover;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navLinks {
+    display: none; /* Hamburger can be added later */
+  }
+
+  .navLogo img {
+    width: 45px;
+    height: 45px;
+  }
+}

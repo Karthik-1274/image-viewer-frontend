@@ -1,0 +1,130 @@
+/* Contact.module.css */
+
+.page {
+  font-family: "Poppins", serif;
+  margin: 0;
+  background: #f8f1e4;
+  color: #4a3b2d;
+  min-height: 100vh;
+}
+
+.contactSection {
+  max-width: 1150px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.underline {
+  width: 80px;
+  height: 4px;
+  background: #b58b35;
+  margin: 10px auto 30px auto;
+  border-radius: 3px;
+}
+
+/* INFO BOXES */
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.infoBox {
+  flex: 0 0 32%;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.infoBox h3 {
+  font-size: 22px;
+  color: #b58b35;
+  margin-bottom: 10px;
+}
+
+.infoBox p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* ICONS SECTION */
+.iconsSection {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.iconsTitle {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.contactIcons {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.iconBox {
+  text-align: center;
+  text-decoration: none;
+  color: #4a3b2d;
+}
+
+.iconBox i {
+  font-size: 40px;
+  color: #b58b35;
+  transition: 0.3s;
+}
+
+.iconBox i:hover {
+  transform: scale(1.15);
+}
+
+.iconBox p {
+  font-size: 18px;
+  margin-top: 8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .infoBox {
+    flex: 0 0 48%;
+  }
+}
+
+@media (max-width: 600px) {
+  .infoBox {
+    flex: 0 0 100%;
+  }
+}
+/* Mobile view: stack icons vertically */
+@media (max-width: 600px) {
+  .contactIcons {
+    flex-direction: column;   /* stack */
+    align-items: center;      /* center horizontally */
+    gap: 25px;                /* spacing between icons */
+  }
+}
+/* Mobile view: stack info boxes vertically */
+@media (max-width: 600px) {
+  .infoRow {
+    flex-direction: column;   /* stack vertically */
+    align-items: center;      /* center boxes */
+  }
+
+  .infoBox {
+    width: 100%;              /* full width */
+    max-width: 400px;         /* optional: keeps it neat */
+  }
+}

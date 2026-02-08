@@ -1,0 +1,83 @@
+/* Services.module.css */
+
+.page {
+  font-family: "Poppins", serif;
+  margin: 0;
+  background: #f8f1e4;
+  color: #4a3b2d;
+  min-height: 100vh;
+}
+
+.servicesSection {
+  max-width: 1150px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.underline {
+  width: 80px;
+  height: 4px;
+  background: #b58b35;
+  margin: 10px auto 25px auto;
+  border-radius: 3px;
+}
+
+.introText {
+  font-size: 18px;
+  line-height: 1.8;
+  /* max-width: 900px; */
+  text-align: justify;
+  /* margin: 0 auto 40px; */
+}
+
+/* GRID */
+.serviceGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.serviceCard {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.serviceCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.serviceCard h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #b58b35;
+  margin-bottom: 8px;
+}
+
+.serviceCard p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .serviceGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .serviceGrid {
+    grid-template-columns: 1fr;
+  }
+}
